@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(0, 0, 0);
+            overflow: hidden;
+        }
+        .loader, .loader span{
+         width: 10em;
+         height: 10em;
+         border: 0.25em solid white;
+         font-size: 30px;
+         border-radius: 10px;
+         position: absolute;
+         mix-blend-mode: screen;
+        }
+        .loader{
+            background-color: rgb(247, 243, 5);
+            animation: rotating 5s linear infinite;
+        }
+        @keyframes rotating {
+            to {
+                transform: rotate(1turn);
+            }
+        }
+        .loader span {
+            animation: de-rotating 7s linear infinite;
+        }
+        @keyframes de-rotating {
+            from, to {
+                transform: rotate(0deg)
+                scale(0.4);
+            }
+            50% {
+                transform: rotate(-400deg)
+                scale(5.5);
+            }
+        }
+        .loader span:nth-child(1) {
+            top: 5em;
+            left: 5em;
+            background-color: rgb(234, 238, 203);
+        }
+         .loader span:nth-child(2) {
+            top: -5em;
+            left: 5em;
+            background-color: rgb(197, 236, 124);
+        }
+         .loader span:nth-child(3) {
+            top: 5em;
+            left: -5em;
+            background-color: rgb(216, 243, 60);
+        }
+         .loader span:nth-child(4) {
+            top: -5em;
+            left: -5em;
+            background-color: rgb(252, 104, 6);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="loader">
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+    </div>
+</body>
+</html>
